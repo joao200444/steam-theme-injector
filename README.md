@@ -2,93 +2,93 @@
 
 # Modsteam
 
-**Injetor de tema para o cliente da Steam, com visual inspirado no Hydra Launcher.**
+**A theme injector for the Steam client, inspired by the Hydra Launcher look.**
 
-![Licença](https://img.shields.io/badge/licen%C3%A7a-AGPL--3.0-16b195?style=for-the-badge)
+![License](https://img.shields.io/badge/license-AGPL--3.0-16b195?style=for-the-badge)
 ![Python](https://img.shields.io/badge/python-3.10%2B-121212?style=for-the-badge&logo=python&logoColor=16b195)
-![Plataforma](https://img.shields.io/badge/plataforma-Windows-121212?style=for-the-badge&logo=windows&logoColor=16b195)
+![Platform](https://img.shields.io/badge/platform-Windows-121212?style=for-the-badge&logo=windows&logoColor=16b195)
 ![Steam](https://img.shields.io/badge/Steam-CEF-121212?style=for-the-badge&logo=steam&logoColor=16b195)
 
 </div>
 
 ---
 
-## O que é
+## What it is
 
-O Modsteam muda a aparência da interface da Steam sem instalar nada dentro dela. Ele se conecta à porta de depuração que o próprio cliente oferece e injeta CSS e JavaScript nas janelas.
+Modsteam changes the look of the Steam interface without installing anything inside it. It connects to the debugging port the client itself exposes and injects CSS and JavaScript into its windows.
 
-Paleta: preto, cinza, verde e branco, com botões arredondados e mais robustos.
+Palette: black, gray, green and white, with rounder and sturdier buttons.
 
-| Item | Cor |
+| Item | Color |
 | --- | --- |
-| Fundo | `#121212` |
-| Fundo escuro | `#0d0d0d` |
-| Texto | `#f0f1f7` |
-| Destaque | `#16b195` |
-| Botão primário | `#f0f1f7` com texto escuro |
+| Background | `#121212` |
+| Dark background | `#0d0d0d` |
+| Text | `#f0f1f7` |
+| Accent | `#16b195` |
+| Primary button | `#f0f1f7` with dark text |
 
-## Como funciona
+## How it works
 
-1. A Steam é feita em Chromium (CEF). Com o arquivo `.cef-enable-debugging` na pasta dela, ela abre a porta `127.0.0.1:8080`.
-2. O `injector.py` lista as janelas da Steam por essa porta.
-3. Para cada janela, ele envia o CSS e os scripts usando o protocolo Chrome DevTools.
-4. Ao salvar qualquer arquivo de tema, a interface atualiza em até 0,5 segundo.
+1. Steam is built on Chromium (CEF). With a `.cef-enable-debugging` file in its folder, it opens port `127.0.0.1:8080`.
+2. `injector.py` lists the Steam windows through that port.
+3. For each window, it sends the CSS and scripts using the Chrome DevTools protocol.
+4. When you save any theme file, the interface updates within 0.5 seconds.
 
-## Instalação
+## Installation
 
-**Requisitos**
+**Requirements**
 
 - Windows
-- Python 3.10 ou mais novo
-- Steam instalada
+- Python 3.10 or newer
+- Steam installed
 
-**Passos**
+**Steps**
 
 ```powershell
-git clone https://github.com/SEU-USUARIO/modsteam.git
+git clone https://github.com/YOUR-USERNAME/modsteam.git
 cd modsteam
 iniciar.bat
 ```
 
-Na primeira vez, o injetor cria o arquivo `.cef-enable-debugging` na pasta da Steam. Reinicie a Steam uma vez e deixe a janela do `iniciar.bat` aberta.
+On the first run, the injector creates the `.cef-enable-debugging` file in the Steam folder. Restart Steam once and keep the `iniciar.bat` window open.
 
-## Estrutura
+## Structure
 
-| Caminho | Função |
+| Path | Purpose |
 | --- | --- |
-| `iniciar.bat` | Instala a dependência e inicia o injetor |
-| `injector.py` | Conecta nas janelas e injeta o tema |
-| `core/cdp.py` | Cliente do protocolo Chrome DevTools |
-| `themes/custom.css` | Visual: cores, botões, campos de texto |
-| `scripts/recolor.js` | Troca as cores azuis fixas da Steam por verde e cinza |
-| `scripts/custom.js` | Script livre para suas próprias mudanças |
+| `iniciar.bat` | Installs the dependency and starts the injector |
+| `injector.py` | Connects to the windows and injects the theme |
+| `core/cdp.py` | Chrome DevTools protocol client |
+| `themes/custom.css` | Look: colors, buttons, text fields |
+| `scripts/recolor.js` | Replaces Steam's hardcoded blues with green and gray |
+| `scripts/custom.js` | Free script for your own changes |
 
-## Personalizando
+## Customizing
 
-Edite `themes/custom.css` e salve. Não precisa reiniciar nada.
+Edit `themes/custom.css` and save. Nothing needs to be restarted.
 
-Variáveis principais:
+Main variables:
 
-| Variável | O que muda |
+| Variable | What it changes |
 | --- | --- |
-| `--color-accent-8` | Cor de destaque (verde) |
-| `--color-dull-*` | Escala de cinzas dos fundos |
-| `--color-text-body-*` | Cores de texto |
+| `--color-accent-8` | Accent color (green) |
+| `--color-dull-*` | Gray scale of the backgrounds |
+| `--color-text-body-*` | Text colors |
 
-## Limitações
+## Limitations
 
-- A Loja e a Comunidade não recebem o tema.
-- É necessário reiniciar a Steam uma vez após a primeira execução.
-- Atualizações da Steam podem mudar nomes de classes e quebrar partes do tema.
+- The Store and Community are not themed.
+- Steam must be restarted once after the first run.
+- Steam updates may rename classes and break parts of the theme.
 
-## Desativar
+## Turning it off
 
-Feche a janela do `iniciar.bat` e reinicie a Steam. A interface volta ao normal.
+Close the `iniciar.bat` window and restart Steam. The interface goes back to normal.
 
-## Aviso
+## Disclaimer
 
-Projeto de fã, sem ligação com a Valve ou com o Hydra Launcher. Steam é marca da Valve Corporation.
+Fan project, not affiliated with Valve or the Hydra Launcher. Steam is a trademark of Valve Corporation.
 
-## Licença
+## License
 
-Distribuído sob a licença **AGPL-3.0**. Veja o arquivo `LICENSE`.
+Distributed under the **AGPL-3.0** license. See the `LICENSE` file.

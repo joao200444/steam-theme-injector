@@ -1,0 +1,219 @@
+:root,
+html,
+body {
+  --color-dull-1: #080808 !important;
+  --color-dull-2: #0d0d0d !important;
+  --color-dull-3: #121212 !important;
+  --color-dull-4: #171717 !important;
+  --color-dull-5: #1c1c1c !important;
+  --color-dull-6: #222222 !important;
+  --color-dull-7: #2a2a2a !important;
+  --color-dull-8: #3a3a3a !important;
+  --color-dull-9: #4d4e53 !important;
+  --color-dull-10: #6b6d75 !important;
+  --color-dull-11: #8e919b !important;
+  --color-dull-12: #d0d1d7 !important;
+
+  --color-greyneutral-1: #080808 !important;
+  --color-greyneutral-2: #0d0d0d !important;
+  --color-greyneutral-3: #121212 !important;
+  --color-greyneutral-4: #171717 !important;
+  --color-greyneutral-5: #1c1c1c !important;
+  --color-greyneutral-6: #222222 !important;
+  --color-greyneutral-7: #2a2a2a !important;
+  --color-greyneutral-8: #3a3a3a !important;
+  --color-greyneutral-9: #4d4e53 !important;
+  --color-greyneutral-10: #6b6d75 !important;
+  --color-greyneutral-11: #8e919b !important;
+  --color-greyneutral-12: #d0d1d7 !important;
+
+  --color-accent-1: #06120f !important;
+  --color-accent-2: #0a1a16 !important;
+  --color-accent-3: #0d2a24 !important;
+  --color-accent-4: #0f3a31 !important;
+  --color-accent-5: #115040 !important;
+  --color-accent-6: #136a55 !important;
+  --color-accent-7: #158a71 !important;
+  --color-accent-8: #16b195 !important;
+  --color-accent-9: #30edc5 !important;
+  --color-accent-10: #52f1d0 !important;
+  --color-accent-11: #8ff6e0 !important;
+  --color-accent-12: #d3fbf3 !important;
+  --color-accent-contrast: #0d0d0d !important;
+
+  --color-text-body-title: #f0f1f7 !important;
+  --color-text-body-subtitle: #e0e1e8 !important;
+  --color-text-body-body: #d0d1d7 !important;
+  --color-text-body-description: #a9abb4 !important;
+  --color-text-body-note: #8e919b !important;
+  --color-text-light-title: #f0f1f7 !important;
+  --color-text-light-subtitle: #e0e1e8 !important;
+  --color-text-light-body: #d0d1d7 !important;
+  --color-text-light-description: #a9abb4 !important;
+  --color-text-light-note: #8e919b !important;
+
+  --GradientColor1: rgb(13, 13, 13) !important;
+  --GradientColor2: rgb(22, 177, 149) !important;
+
+  --virtualmenu-accent: #16b195 !important;
+  --virtualmenu-bg: #121212 !important;
+  --virtualmenu-bg-hover: #222222 !important;
+  --virtualmenupointer-color: #16b195 !important;
+
+  --radius-sm: 4px !important;
+  --radius-md: 8px !important;
+  --radius-lg: 12px !important;
+  --font-family: "Noto Sans", "Motiva Sans", Helvetica, sans-serif !important;
+  --font-weight-regular: 400 !important;
+  --font-weight-medium: 500 !important;
+  --font-weight-heavy: 700 !important;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+::selection {
+  background: rgba(22, 177, 149, 0.45);
+  color: #ffffff;
+}
+
+button.DialogButton {
+  background: rgba(255, 255, 255, 0.06) !important;
+  color: #f0f1f7 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  box-shadow: none !important;
+  min-height: 40px;
+  transition: all ease 0.2s !important;
+}
+
+button.DialogButton::before {
+  background: transparent !important;
+  opacity: 0 !important;
+}
+
+button.DialogButton:hover,
+button.DialogButton.gpfocus {
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+button.DialogButton:enabled:active {
+  opacity: 0.7;
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+button.DialogButton:disabled,
+button.DialogButton.Disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: rgba(255, 255, 255, 0.04) !important;
+  color: #8e919b !important;
+}
+
+button.DialogButton.Small {
+  min-height: 28px;
+  border-radius: 6px !important;
+  font-size: 12px;
+}
+
+button.DialogButton.Primary {
+  background: #f0f1f7 !important;
+  color: #121212 !important;
+  border-color: transparent !important;
+}
+
+button.DialogButton.Primary:hover,
+button.DialogButton.Primary.gpfocus:not(.Disabled) {
+  background: #dadbe1 !important;
+  color: #121212 !important;
+}
+
+button.DialogButton.Primary:disabled,
+button.DialogButton.Primary.Disabled {
+  background: #f0f1f7 !important;
+  color: #121212 !important;
+}
+
+button.DialogButton.GreenPlay {
+  background: #16b195 !important;
+  color: #07110f !important;
+  border-color: transparent !important;
+}
+
+button.DialogButton.GreenPlay:hover,
+button.DialogButton.GreenPlay.gpfocus {
+  background: #30edc5 !important;
+  color: #07110f !important;
+  box-shadow: 0 0 14px rgba(48, 237, 197, 0.25) !important;
+}
+
+.DialogInput,
+.DialogTextInputBase,
+._DialogInputContainer,
+.DialogDropDown,
+input[type="text"],
+input[type="search"],
+input[type="password"],
+textarea,
+select {
+  background: #0d0d0d !important;
+  color: #f0f1f7 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 8px !important;
+  transition: border-color ease 0.2s;
+}
+
+.DialogInput:hover,
+.DialogTextInputBase:not(:disabled):hover,
+.DialogDropDown:hover {
+  border-color: rgba(255, 255, 255, 0.18) !important;
+}
+
+.DialogInput:focus,
+.DialogTextInputBase:focus,
+.DialogTextInputBase:focus-within,
+._DialogInputContainer:focus,
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: rgba(240, 241, 247, 0.5) !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.DialogToggleField_Option.Active {
+  background: #f0f1f7 !important;
+  color: #121212 !important;
+}
+
+a {
+  color: #30edc5;
+}
+
+a:hover {
+  color: #f0f1f7;
+}
